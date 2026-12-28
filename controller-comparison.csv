@@ -1,0 +1,5 @@
+target_set,controller,targets,success_percent,median_position_error_mm,median_orientation_error_rad_rounded,mean_first_success_step_on_successful_trials
+Validated,Learned policy,300,76,8.145,0.068,12.066
+Validated,Restarted IK + PD,300,99,0.058,0,12.569
+Random box,Learned policy,300,53,14.14,0.086,12.031
+Random box,Restarted IK + PD,300,79.333,0.145,0,13.059

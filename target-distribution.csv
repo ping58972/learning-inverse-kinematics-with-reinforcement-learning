@@ -1,0 +1,5 @@
+training_distribution,evaluation_distribution,targets,success_percent,median_position_error_mm,median_orientation_error_rad
+Validated,Validated,300,38.3,3.7,0.265
+Validated,Random box,300,27,4.2,0.324
+Random box,Validated,300,43,5.2,0.238
+Random box,Random box,300,36.7,6.3,0.258

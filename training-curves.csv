@@ -1,0 +1,86 @@
+policy,training_steps,held_success_percent,median_position_error_mm,median_orientation_error_rad
+Linear reward,0,0.0,364.0,1.313
+Linear reward,51200,0.0,92.7,0.589
+Linear reward,102400,0.0,113.1,0.344
+Linear reward,153600,0.0,99.4,0.355
+Linear reward,204800,0.0,108.7,0.351
+Linear reward,256000,0.0,111.2,0.336
+Linear reward,307200,1.0,96.4,0.277
+Linear reward,358400,1.0,84.7,0.28
+Linear reward,409600,2.0,64.0,0.307
+Linear reward,460800,6.0,47.3,0.311
+Linear reward,512000,14.0,32.6,0.289
+Linear reward,563200,24.0,17.7,0.299
+Linear reward,614400,27.0,12.3,0.298
+Linear reward,665600,29.0,10.7,0.285
+Linear reward,716800,30.0,10.3,0.268
+Linear reward,768000,31.0,9.3,0.271
+Linear reward,798720,31.0,9.6,0.272
+Inverse reward,0,0.0,364.0,1.313
+Inverse reward,51200,0.0,413.8,0.312
+Inverse reward,102400,0.0,336.7,0.191
+Inverse reward,153600,0.0,299.4,0.1
+Inverse reward,204800,0.0,273.2,0.055
+Inverse reward,256000,0.0,308.7,0.055
+Inverse reward,307200,0.0,283.5,0.036
+Inverse reward,358400,1.0,286.6,0.03
+Inverse reward,409600,0.0,277.7,0.026
+Inverse reward,460800,0.0,290.8,0.024
+Inverse reward,512000,0.0,271.9,0.021
+Inverse reward,563200,0.0,261.4,0.015
+Inverse reward,614400,0.0,272.5,0.017
+Inverse reward,665600,0.0,274.4,0.016
+Inverse reward,716800,0.0,272.3,0.015
+Inverse reward,768000,0.0,270.3,0.012
+Inverse reward,798720,0.0,271.9,0.011
+Combined reward,0,0.0,364.0,1.313
+Combined reward,51200,1.0,84.3,0.368
+Combined reward,102400,1.0,81.5,0.262
+Combined reward,153600,1.0,66.5,0.257
+Combined reward,204800,18.0,26.9,0.29
+Combined reward,256000,33.0,11.2,0.278
+Combined reward,307200,34.0,10.0,0.28
+Combined reward,358400,35.0,8.0,0.277
+Combined reward,409600,35.0,7.2,0.286
+Combined reward,460800,36.0,6.2,0.274
+Combined reward,512000,38.0,5.6,0.27
+Combined reward,563200,38.0,4.7,0.275
+Combined reward,614400,36.0,4.3,0.267
+Combined reward,665600,38.0,3.7,0.262
+Combined reward,716800,37.0,4.5,0.268
+Combined reward,768000,35.0,3.8,0.26
+Combined reward,798720,35.0,3.2,0.266
+Custom reward,0,0.0,364.0,1.313
+Custom reward,51200,0.0,80.4,0.562
+Custom reward,102400,1.0,57.0,0.341
+Custom reward,153600,4.0,53.9,0.307
+Custom reward,204800,3.0,62.1,0.339
+Custom reward,256000,10.0,57.7,0.288
+Custom reward,307200,14.0,44.2,0.29
+Custom reward,358400,15.0,28.5,0.277
+Custom reward,409600,28.0,16.7,0.287
+Custom reward,460800,34.0,13.1,0.293
+Custom reward,512000,37.0,10.5,0.271
+Custom reward,563200,35.0,9.9,0.284
+Custom reward,614400,34.0,9.6,0.266
+Custom reward,665600,35.0,8.7,0.261
+Custom reward,716800,36.0,8.4,0.27
+Custom reward,768000,35.0,8.5,0.276
+Custom reward,798720,36.0,8.3,0.276
+Behavior cloning + PPO,0,36.0,28.3,0.191
+Behavior cloning + PPO,51200,20.0,40.1,0.295
+Behavior cloning + PPO,102400,36.0,27.0,0.172
+Behavior cloning + PPO,153600,61.0,14.4,0.123
+Behavior cloning + PPO,204800,53.0,16.8,0.148
+Behavior cloning + PPO,256000,48.0,17.7,0.141
+Behavior cloning + PPO,307200,64.0,12.8,0.133
+Behavior cloning + PPO,358400,71.0,13.5,0.1
+Behavior cloning + PPO,409600,83.0,9.8,0.084
+Behavior cloning + PPO,460800,85.0,9.3,0.072
+Behavior cloning + PPO,512000,86.0,9.7,0.06
+Behavior cloning + PPO,563200,84.0,9.7,0.054
+Behavior cloning + PPO,614400,83.0,8.4,0.059
+Behavior cloning + PPO,665600,81.0,8.3,0.059
+Behavior cloning + PPO,716800,80.0,8.8,0.06
+Behavior cloning + PPO,768000,76.0,8.4,0.065
+Behavior cloning + PPO,798720,77.0,8.0,0.064
