@@ -4,6 +4,36 @@ I trained a simulated seven-joint Forte arm to reach target positions and orient
 
 [![Learned reaching policy above and restarted numerical IK below on the same target](media/preview.gif)](media/learned-policy-vs-numerical-ik.mp4)
 
+## Run the standalone demo
+
+The runnable project uses a standalone seven-axis kinematic arm with bounded position commands and a geometric floor check. It generates reachable and random-box targets, builds demonstrations with restarted numerical IK, and supports both behavior cloning followed by PPO and PPO from scratch. The Forte results below were measured in a separate MuJoCo setup.
+
+From the repository root, create and activate a Python virtual environment, then install the dependencies.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Run the numerical baseline and evaluate the included PyTorch checkpoints on newly generated targets.
+
+```bash
+python reaching.py compare --checkpoint checkpoints/clone-ppo.pt --output runs/clone-comparison
+python reaching.py compare --checkpoint checkpoints/ppo.pt --output runs/ppo-comparison
+```
+
+On 80 new reachable targets, the bundled cloning-plus-PPO policy reached 100% success and the PPO-only policy reached 35%. On 80 random box targets they reached 55.0% and 1.2%, respectively. The restarted numerical IK benchmark reached 100% and 58.8% on the same sets. Both policies were trained for 140,000 PPO interactions. The cloned policy also used 360 demonstrations.
+
+Train both approaches, using separate directories to keep the metrics and checkpoints.
+
+```bash
+python reaching.py train --initialization clone --output runs/clone
+python reaching.py train --initialization fresh --output runs/fresh
+```
+
+The [reaching CLI](reaching.py) generates its own data and writes evaluation tables and plots. Its standalone success condition is 25 mm of position error, 0.20 rad of orientation error, and no floor crossing during the episode. The [arm geometry and IK](arm.py) and [PPO update](ppo.py) are included.
+
 ## What I built
 
 - Built a target-generation pipeline using joint-space sampling, forward kinematics, task-region filters, and checks for floor and self-collision. Also sampled poses directly inside a Cartesian box to test how target generation changes the distribution.
